@@ -2,8 +2,11 @@
 
 ## How do I get there?
 
-You need to look for Scouts in the overworld currently, and each kill may give you a forgotten tech fragment
+You need to look for Scouts in the overworld currently, and each kill may give you a forgotten tech fragment.
+
 9 of these make a War Block in the crafting grid.
 Crafting the spark of war requires 5 bullets in a cross shape pattern.
+
 Right click on the War Block! 
-Welcome to the Warground
+
+Welcome to the Warground...
