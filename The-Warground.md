@@ -1,0 +1,1 @@
+_ Are you ready to brave the unforgivable lands? Build a portal out of war blocks to take on this challenge! High risk and high reward! (And some lore sprinkled in there) _
