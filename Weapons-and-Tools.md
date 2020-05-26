@@ -1,10 +1,10 @@
-### Weapons
+# Weapons
 ## Firearms
-# AWP
-# Pistol
-# M57 Pilum
-# MAGA Shotgun
+### AWP
+### Pistol
+### M57 Pilum
+### MAGA Shotgun
 ## Melee
-# Money Sword
+### Money Sword
 
 
