@@ -6,7 +6,9 @@
 **[Basic Blocks](https://github.com/DereC4/tcraft/wiki/Basic-Blocks)**
 
 ## The Armory
-**[Weapons](https://github.com/DereC4/tcraft/wiki/Weapons)**
+**[Firearms](https://github.com/DereC4/tcraft/wiki/Firearms)**
+
+**[Throwables](https://github.com/DereC4/tcraft/wiki/Throwables)**
 
 **[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
 
