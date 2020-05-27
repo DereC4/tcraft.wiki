@@ -5,9 +5,12 @@
 ## Blocks
 **[Basic Blocks](https://github.com/DereC4/tcraft/wiki/Basic-Blocks)**
 
-## Items
+## The Armory
 **[Weapons](https://github.com/DereC4/tcraft/wiki/Weapons)**
 
+**[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
+
+## Tools
 **[Tools](https://github.com/DereC4/tcraft/wiki/Tools)**
 
 **[Commands and Keybinds](https://github.com/DereC4/tcraft/wiki/Commands-Keybinds)**
