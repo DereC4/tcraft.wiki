@@ -9,3 +9,5 @@
 It's a trapdoor made of money, hence it's ineffectiveness at doing anything really
 ### Money Chair
 Chair functionality coming soon, for now it's just a furniture/deco item
+
+_Old money textures_
