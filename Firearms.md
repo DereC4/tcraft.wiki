@@ -1,4 +1,3 @@
-# Weapons
 _Welcome to the armory_
 
 ## Firearms
