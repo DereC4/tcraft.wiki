@@ -2,6 +2,10 @@
 
 **[Home](https://github.com/DereC4/tcraft/wiki)**
 
+## Blocks
+**[Basic Blocks](https://github.com/DereC4/tcraft/wiki/Basic-Blocks)**
+
+## Items
 **[Weapons](https://github.com/DereC4/tcraft/wiki/Weapons)**
 
 **[Tools](https://github.com/DereC4/tcraft/wiki/Tools)**
