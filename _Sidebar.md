@@ -10,6 +10,8 @@
 
 **[Throwables](https://github.com/DereC4/tcraft/wiki/Throwables)**
 
+**[Ammo](https://github.com/DereC4/tcraft/wiki/Ammunition)**
+
 **[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
 
 ## Tools
