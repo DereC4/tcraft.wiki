@@ -5,3 +5,6 @@ Ah, the warblock. The first thing I added. It's the path to the Warground and ou
 
 ### Converter
 Obtaining still being implemented, but it's meant to allow conversion of emeralds to money in a 1:1 ratio
+
+(This function works)
+
