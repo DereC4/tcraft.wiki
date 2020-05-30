@@ -32,3 +32,6 @@
 **[The Warground](https://github.com/DereC4/tcraft/wiki/The-Warground)**
 
 **[Murica](https://github.com/DereC4/tcraft/wiki/Murica)**
+
+## Guides
+**[Beginner Guide/FAQ](https://github.com/DereC4/tcraft/wiki/Beginner-Guides)**
