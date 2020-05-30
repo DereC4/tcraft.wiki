@@ -21,6 +21,13 @@
 
 **[Commands and Keybinds](https://github.com/DereC4/tcraft/wiki/Commands-Keybinds)**
 
+## Mobs
+**[Non Affiliated](https://github.com/DereC4/tcraft/wiki/Non-Affiliated-Mobs)**
+
+**[Trump Sided](https://github.com/DereC4/tcraft/wiki/T-Side-Mobs)**
+
+**[Hex Sided](https://github.com/DereC4/tcraft/wiki/Hex-Sided-Mobs)**
+
 ## Dimensions
 **[The Warground](https://github.com/DereC4/tcraft/wiki/The-Warground)**
 
