@@ -1,6 +1,7 @@
 ## Money
 ### Block of Money
 3x3 Money
+Used to create portal frame for MURICA and a few other blocks
 ### Money Fence
 ### Money Slab
 ### Money Wall
