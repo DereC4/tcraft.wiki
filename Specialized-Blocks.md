@@ -2,6 +2,7 @@
 
 ### War Block
 Ah, the warblock. The first thing I added. It's the path to the Warground and out.
+![](https://i.imgur.com/aZLo5m0.png)
 
 ### Converter
 Obtained through crafting and it's meant to allow conversion of emeralds to money in a 1:1 ratio
