@@ -5,6 +5,8 @@
 ## Blocks
 **[Basic Blocks](https://github.com/DereC4/tcraft/wiki/Basic-Blocks)**
 
+**[Special Blocks](https://github.com/DereC4/tcraft/wiki/Specialized-Blocks)**
+
 ## The Armory
 **[Firearms](https://github.com/DereC4/tcraft/wiki/Firearms)**
 
