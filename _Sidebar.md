@@ -17,9 +17,9 @@
 **[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
 
 ## Tools
-**[Tools](https://github.com/DereC4/tcraft/wiki/Tools)**
+**[Normal Tools](https://github.com/DereC4/tcraft/wiki/Tools)**
 
-**[Commands and Keybinds](https://github.com/DereC4/tcraft/wiki/Commands-Keybinds)**
+**[Special Tools](https://github.com/DereC4/tcraft/wiki/Special-Tools)**
 
 ## Mobs
 **[Non Affiliated](https://github.com/DereC4/tcraft/wiki/Non-Affiliated-Mobs)**
@@ -35,3 +35,6 @@
 
 ## Guides
 **[Beginner Guide/FAQ](https://github.com/DereC4/tcraft/wiki/Beginner-Guides)**
+
+## Other
+**[Commands and Keybinds](https://github.com/DereC4/tcraft/wiki/Commands-Keybinds)**
