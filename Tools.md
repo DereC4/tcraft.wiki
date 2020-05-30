@@ -6,4 +6,5 @@ Chance to drop money upon mining certain things
 ### Moneycutter
 Easy money harvesting
 ### Swiss Army Knife
+Still testing but should quickly clear "leafy" things
 
