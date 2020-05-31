@@ -28,7 +28,7 @@
 
 **[Hex Sided](https://github.com/DereC4/tcraft/wiki/Hex-Sided-Mobs)**
 
-## Dimensions (and their respective biomes/structures)
+## Dimensions 
 **[The Warground](https://github.com/DereC4/tcraft/wiki/The-Warground)**
 
 **[Murica](https://github.com/DereC4/tcraft/wiki/Murica)**
