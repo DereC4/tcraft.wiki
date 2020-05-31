@@ -10,7 +10,7 @@
 ## The Armory
 **[Firearms](https://github.com/DereC4/tcraft/wiki/Firearms)**
 
-**[Ammo/Throwables](https://github.com/DereC4/tcraft/wiki/Ammo/Throwables)**
+**[Ammo/Throwables](https://github.com/DereC4/tcraft/wiki/Ammunition/Throwables)**
 
 **[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
 
