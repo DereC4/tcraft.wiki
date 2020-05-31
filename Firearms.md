@@ -10,9 +10,11 @@ Best Rocket launcher ever
 ### MAGA Shotgun
 WIP Weapon (Actually it should work now)
 ### Assault Rifle
-Hold right click to fire
+Hold right click to fire. _A rapid-fire, magazine-fed automatic rifle designed for infantry use_
+Utilized by the Hex during the War
 ### Money Assault Rifle
 It costs 400 thousand dollars to shoot this gun for 12 seconds
+Standard issue gun given to Trump soldiers during the war, but later found itself in the hands of MURICA citizens
 ### Hex Handgun
 I liked making that gun and the textures
 
