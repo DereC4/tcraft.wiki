@@ -1,10 +1,14 @@
 # Hostile
 ### Failed Golem
 It's like a titan but more horrifying when it's chasing after you
+### America Man
+Dodging those copyright strikes. He'll stop you from robbing that dimension because we all know that's what you do first thing.
 
 # Passive
 ### Money Squid
 Peaceful mechanical abominations that inhabited the liquefied money lakes formed after the bombs fell.
+### Random Citizen
+Just innocent citizens living in Moneyland
 
 # Neutral
 ### Lab Experiments
