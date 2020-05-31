@@ -1,5 +1,0 @@
-# Ammo
-
-### Bullet
-
-### Rocket
