@@ -1,4 +1,4 @@
-# Leaders
+# Bosses
 ### The EVA
 I tried with the model okay. I REALLY DID
 ### The Official
@@ -7,7 +7,7 @@ Def not another anime reference
 Def not a league reference
 ### The Ninja
 
-# Subordinates
+# Mobs
 
 ### Hex Soldier
 
