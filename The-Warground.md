@@ -11,3 +11,9 @@ Right click on the War Block!
 
 Welcome to the Warground...
 ![Image of the Warground](https://i.imgur.com/ZtpCain.png)
+
+## Biomes
+### Warzone
+### War Torn Plains
+### Money Lake
+### Lab Ruins
