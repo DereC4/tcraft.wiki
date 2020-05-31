@@ -1,3 +1,6 @@
+# Bosses
+### The Trump
+
 ### Trump Squad
 Three variants. 
 They used to use human soldiers but those were phased out due to their incompetence and replaced with a robotic variant which actually fired guns. The robots were also more cash efficient because all the humans did was punch.
