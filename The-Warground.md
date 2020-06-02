@@ -16,4 +16,5 @@ Welcome to the Warground...
 ### Warzone
 ### War Torn Plains
 ### Money Lake
+### War Wastes
 ### Lab Ruins
