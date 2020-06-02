@@ -18,3 +18,26 @@ Welcome to the Warground...
 ### Money Lake
 ### War Wastes
 ### Lab Ruins
+
+## Notable Structures
+
+### Mech Ruins
+Remains of the massive constructs used in the War.
+
+They actually have decent loot on them if you bother to harvest some. Also a source of converters, which they used for power.
+### Bunkers
+Constructed by both civilians and soldiers before, during, and after the War. A few bunkers have been made in the overworld. Perhaps a sign of survivors?
+
+Each bunker comes with provisions and necessities like guns, bullets and money! (Food was considered optional and that might be why there's not much people left in those bunkers)
+
+More bunkers being added each update!
+### Remains of civilization 
+These include public transit systems, derailed trains, fallen buildings, buried offices
+### Remains of the Arctic Wall
+It was meant as a deterrent as they couldn't waste resources filling in the actual wall and it was left hollow. Apparently it was just for show, which was probably why it got breached so fast. 
+
+### Farms
+Just simple farms left laying around after people evacuated
+
+### Lab Ruins
+Various parts of the Lab System left exposed
