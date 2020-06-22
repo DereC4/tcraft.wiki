@@ -9,6 +9,8 @@ Dodging those copyright strikes. He'll stop you from robbing that dimension beca
 Peaceful mechanical abominations that inhabited the liquefied money lakes formed after the bombs fell.
 ### Random Citizen
 Just innocent citizens living in Moneyland
+### Ollama
+He was just a llama. Swimming in the-
 
 # Neutral
 ### Lab Experiments
