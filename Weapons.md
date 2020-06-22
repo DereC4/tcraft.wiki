@@ -18,4 +18,10 @@ Standard issue gun given to Trump soldiers during the war, but later found itsel
 ### Hex Handgun
 I liked making that gun and the textures
 
+## Melee Weapons
+### Money Sword
+It's a sword made of money. What'd you expect?
 
+## Other Weapons
+### The Fnatic's Weapon
+The main reason why I love that boss fight
