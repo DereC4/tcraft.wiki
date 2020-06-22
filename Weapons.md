@@ -21,6 +21,9 @@ I liked making that gun and the textures
 ## Melee Weapons
 ### Money Sword
 It's a sword made of money. What'd you expect?
+### Riot Shield
+Can be used as a melee weapon as well
+Holding it in the off hand causes similar functionality as a shield to happen, only that you don't need to hold right click and can still move around and it'll constantly block for you. However, it comes at a cost of speed.
 
 ## Other Weapons
 ### The Fnatic's Weapon
