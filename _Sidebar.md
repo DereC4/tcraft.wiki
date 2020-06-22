@@ -8,11 +8,9 @@
 **[Special Blocks](https://github.com/DereC4/tcraft/wiki/Specialized-Blocks)**
 
 ## The Armory
-**[Firearms](https://github.com/DereC4/tcraft/wiki/Firearms)**
+**[Weapons](https://github.com/DereC4/tcraft/wiki/Weapons)**
 
 **[Ammo/Throwables](https://github.com/DereC4/tcraft/wiki/Ammunition-and-Throwables)**
-
-**[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
 
 **[Armor](https://github.com/DereC4/tcraft/wiki/Armor)**
 ## Tools
