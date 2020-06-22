@@ -14,6 +14,7 @@
 
 **[Melee Weapons](https://github.com/DereC4/tcraft/wiki/Melee-Weapons)**
 
+**[Armor](https://github.com/DereC4/tcraft/wiki/Armor)**
 ## Tools
 **[Normal Tools](https://github.com/DereC4/tcraft/wiki/Tools)**
 
