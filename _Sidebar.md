@@ -34,5 +34,6 @@
 ## Guides
 **[Beginner Guide/FAQ](https://github.com/DereC4/tcraft/wiki/Beginner-Guides)**
 
+**[Achievement Guide](https://github.com/DereC4/tcraft/wiki/Achievement-Guide)**
 ## Other
 **[Commands and Keybinds](https://github.com/DereC4/tcraft/wiki/Commands-Keybinds)**
