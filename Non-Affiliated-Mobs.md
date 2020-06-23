@@ -11,6 +11,8 @@ Peaceful mechanical abominations that inhabited the liquefied money lakes formed
 Just innocent citizens living in Moneyland
 ### Ollama
 He was just a llama. Swimming in the-
+### Teenager
+Just a depressed kid in Moneyland
 
 # Neutral
 ### Lab Experiments
