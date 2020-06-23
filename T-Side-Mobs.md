@@ -8,6 +8,7 @@ They used to use human soldiers but those were phased out due to their incompete
 ### Trump Soldier
 Standard footsoldiers/mechanical abominations used first as infantry, but were then put into policing the new police state.
 ### Death Squad Golem
+Specialized units found in extermination squads sent to cleanse the Lab Ruins 
 ### Armored Trump Soldier
 Trumpsoldier AI put into a tougher mech body to serve as armored units.
 ### Demo Unit
