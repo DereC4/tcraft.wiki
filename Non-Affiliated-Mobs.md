@@ -20,5 +20,5 @@ They have the hair. They got the suit. What could be missing?
 ### Lab Experiments
 After the massive laboratory systems were eliminated, the surviving specimens found themselves in a world with no containment. 
 ###
-### Trumperman
+### Trumperman (miniboss)
 Legends speak of a fictional supernatural character stalking, abducting and traumatizing normal citizens. The last thing they hear is "you're fired"
