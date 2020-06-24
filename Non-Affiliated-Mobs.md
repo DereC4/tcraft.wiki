@@ -13,6 +13,8 @@ Just innocent citizens living in Moneyland
 He was just a llama. Swimming in the-
 ### Teenager
 Just a depressed kid in Moneyland
+### Trump Wannabe
+They have the hair. They got the suit. What could be missing?
 
 # Neutral
 ### Lab Experiments
