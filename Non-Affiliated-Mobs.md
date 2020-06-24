@@ -19,3 +19,6 @@ They have the hair. They got the suit. What could be missing?
 # Neutral
 ### Lab Experiments
 After the massive laboratory systems were eliminated, the surviving specimens found themselves in a world with no containment. 
+###
+### Trumperman
+Legends speak of a fictional supernatural character stalking, abducting and traumatizing normal citizens. The last thing they hear is "you're fired"
