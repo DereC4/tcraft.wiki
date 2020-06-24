@@ -19,3 +19,7 @@ Want the OP Rocket Launcher? It's gonna cost you... a few deaths
 Sent to multiple dimensions to locate potential threats/habitable worlds 
 
 One of the few enemy mobs that can be found in the vanilla dimensions
+### Mobile TNT
+Mobile suicide bombers mass produced and sent out in thousands to destroy enemy territory and breach walls before the attacking force arrived to finish them off.
+
+After the war they were left to float around in hopes that they could one day explode.
