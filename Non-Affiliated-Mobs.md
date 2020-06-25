@@ -22,3 +22,5 @@ After the massive laboratory systems were eliminated, the surviving specimens fo
 ###
 ### Trumperman (miniboss)
 Legends speak of a fictional supernatural character stalking, abducting and traumatizing normal citizens. The last thing they hear is "you're fired"
+
+High risk high reward neutral mob that spawns randomly 
