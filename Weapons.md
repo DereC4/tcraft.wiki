@@ -38,3 +38,6 @@ Holding it in the off hand causes similar functionality as a shield to happen, o
 ## Other Weapons
 ### The Fnatic's Weapon
 The main reason why I love that boss fight
+
+### Burger
+The deadliest weapon for your body
